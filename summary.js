@@ -1,0 +1,1 @@
+globalThis.PaperStudy = {"seed":20261213,"rows":453,"tallFirst":446,"search":359,"wins":62,"ties":38,"sortedWins":58,"sortedTies":42,"losses":0,"lower":56,"permutations23":[[4,3],[5,3],[4,3],[4,3],[4,3],[4,3]]};
